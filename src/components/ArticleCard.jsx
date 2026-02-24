@@ -2,9 +2,13 @@ function ArticleCard({ article }) {
   if (!article) return null;
 
   return (
-    <div className="card">
+    <div className="card" style={{ marginBottom: "20px" }}>
       {article.urlToImage && (
-        <img src={article.urlToImage} alt={article.title} />
+        <img
+          src={article.urlToImage}
+          alt={article.title}
+          style={{ width: "100%", maxHeight: "200px", objectFit: "cover" }}
+        />
       )}
 
       <h3>{article.title}</h3>
@@ -17,4 +21,5 @@ function ArticleCard({ article }) {
     </div>
   );
 }
+
 export default ArticleCard;

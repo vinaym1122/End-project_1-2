@@ -10,10 +10,10 @@ function Navbar() {
         </h2>
 
         <div className="nav-links">
-          <Link to="/">Home</Link>
-          <Link to="/category/technology">Technology</Link>
-          <Link to="/category/business">Business</Link>
-          <Link to="/saved">Saved</Link>
+          <Link to="/" className="nav-link">Home</Link>
+          <Link to="/category/technology" className="nav-link">Technology</Link>
+          <Link to="/category/business" className="nav-link">Business</Link>
+          <Link to="/saved" className="nav-link">Saved</Link>
         </div>
       </div>
     </nav>

@@ -19,7 +19,11 @@
   font-weight: bold;
 }
 
-.nav-links a {
+.nav-links {
+  display: flex;
+}
+
+.nav-link {
   margin-left: 25px;
   text-decoration: none;
   color: white;
@@ -27,6 +31,6 @@
   transition: 0.3s ease;
 }
 
-.nav-links a:hover {
+.nav-link:hover {
   color: #38bdf8;
 }
